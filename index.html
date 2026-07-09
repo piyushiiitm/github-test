@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevOps Engineer Profile</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    padding:40px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.header{
+    background:linear-gradient(135deg,#0f4c81,#1976d2);
+    color:white;
+    padding:40px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+}
+
+.header-text h1{
+    font-size:40px;
+}
+
+.header-text h3{
+    margin-top:10px;
+    font-weight:400;
+}
+
+.header-text p{
+    margin-top:15px;
+    line-height:1.6;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:320px 1fr;
+}
+
+.sidebar{
+    background:#f7f9fc;
+    padding:30px;
+    border-right:1px solid #ddd;
+}
+
+.main{
+    padding:30px;
+}
+
+.section{
+    margin-bottom:35px;
+}
+
+.section h2{
+    color:#1976d2;
+    margin-bottom:15px;
+    border-bottom:3px solid #1976d2;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+.skill{
+    display:inline-block;
+    background:#1976d2;
+    color:white;
+    padding:8px 15px;
+    margin:6px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+.exp-box{
+    background:#f7f9fc;
+    padding:20px;
+    border-left:5px solid #1976d2;
+    margin-bottom:20px;
+}
+
+.footer{
+    background:#1976d2;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+@media(max-width:850px){
+
+.header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.content{
+    grid-template-columns:1fr;
+}
+
+.sidebar{
+    border-right:none;
+    border-bottom:1px solid #ddd;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<img src="./public/image/1.jpeg"
+class="profile-img"
+alt="DevOps Engineer">
+
+<div class="header-text">
+<h1>John Anderson</h1>
+<h3>Senior DevOps Engineer</h3>
+
+<p>
+Experienced DevOps Engineer with 8+ years of expertise in
+Cloud Infrastructure, CI/CD, Kubernetes, Docker,
+Terraform, AWS, Azure and Linux Administration.
+Passionate about automation, scalability,
+and delivering highly available cloud platforms.
+</p>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<div class="sidebar">
+
+<div class="section contact">
+<h2>Contact</h2>
+
+<p>📧 john.anderson@email.com</p>
+<p>📱 +91 9876543210</p>
+<p>📍 Bangalore, India</p>
+<p>🌐 github.com/johnanderson</p>
+<p>💼 linkedin.com/in/johnanderson</p>
+
+</div>
+
+<div class="section">
+
+<h2>Skills</h2>
+
+<div class="skill">AWS</div>
+<div class="skill">Azure</div>
+<div class="skill">Docker</div>
+<div class="skill">Kubernetes</div>
+<div class="skill">Terraform</div>
+<div class="skill">Jenkins</div>
+<div class="skill">GitHub Actions</div>
+<div class="skill">Linux</div>
+<div class="skill">Shell Script</div>
+<div class="skill">Python</div>
+<div class="skill">Ansible</div>
+<div class="skill">Prometheus</div>
+<div class="skill">Grafana</div>
+<div class="skill">ELK</div>
+
+</div>
+
+<div class="section">
+
+<h2>Certifications</h2>
+
+<ul>
+<li>AWS Certified Solutions Architect</li>
+<li>Certified Kubernetes Administrator (CKA)</li>
+<li>HashiCorp Terraform Associate</li>
+<li>Azure Administrator Associate</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="section">
+
+<h2>Professional Summary</h2>
+
+<p style="line-height:1.8;">
+Designing scalable cloud infrastructure and automating
+deployment pipelines using modern DevOps tools.
+Strong experience with Infrastructure as Code,
+container orchestration, monitoring,
+logging, and production support for enterprise applications.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Experience</h2>
+
+<div class="exp-box">
+
+<h3>Senior DevOps Engineer</h3>
+
+<h4>ABC Technologies (2022 - Present)</h4>
+
+<ul>
+<li>Managed Kubernetes clusters hosting 500+ microservices.</li>
+<li>Built CI/CD pipelines using Jenkins and GitHub Actions.</li>
+<li>Reduced deployment time by 70%.</li>
+<li>Implemented Terraform infrastructure across AWS.</li>
+<li>Automated monitoring using Prometheus and Grafana.</li>
+
+</ul>
+
+</div>
+
+<div class="exp-box">
+
+<h3>DevOps Engineer</h3>
+
+<h4>XYZ Solutions (2018 - 2022)</h4>
+
+<ul>
+
+<li>Maintained Linux production servers.</li>
+<li>Containerized applications using Docker.</li>
+<li>Implemented Ansible automation.</li>
+<li>Managed AWS EC2, VPC, IAM, RDS and S3.</li>
+<li>Configured Nginx load balancers.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Education</h2>
+
+<p><strong>B.Tech - Computer Science</strong></p>
+<p>Indian Institute of Technology</p>
+<p>2014 - 2018</p>
+
+</div>
+
+<div class="section">
+
+<h2>Projects</h2>
+
+<ul>
+<li>Enterprise Kubernetes Platform</li>
+<li>Multi-Cloud Infrastructure Automation</li>
+<li>Zero Downtime CI/CD Pipeline</li>
+<li>Disaster Recovery Automation</li>
+<li>Cloud Cost Optimization Framework</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 DevOps Engineer Portfolio
+</div>
+
+</div>
+
+</body>
+</html>
